@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12%;
+}
+
+.right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    width: 580px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li{
+
+    list-style: none;
+}
+
+nav ul li a {
+text-decoration: none;
+font-size: 14px;
+color: rgb(99, 96, 95);
+
+
+}.right .icons{
+    display: flex;
+    align-items: flex-end;
+    gap:8px;
+
+}
+svg{
+    height: 22px;
+    width: 22px;
+   
+    color:white;
+
+}
+
+.home{
+    color:#81C408;
+}
+
+.logo h1{
+    color:#81C408;
+}
+
+.shop{
+    position: relative;
+}
+
+.shop::before{
+    content:"3";
+    color:rgb(7, 7, 7);
+    position: absolute;
+   padding: 2px;
+width: 10px;
+
+height: 10px;
+right:-4px;
+top:-3px;
+    border-radius:10px;
+    background-color: rgb(231, 200, 20);
+    text-align: center;
+    font-size: 10px;
+    
+}
+
+.shop_num{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+}
